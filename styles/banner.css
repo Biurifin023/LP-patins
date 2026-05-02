@@ -61,3 +61,27 @@
     transform: translateX(-50%);
   }
 }
+
+@media (max-width: 23.4375rem) {
+  .banner {
+    padding-block: 1.5rem;
+
+    .scroller {
+      padding-block: 0.75rem;
+    }
+
+    .track {
+      gap: 1rem;
+      padding-right: 1rem;
+
+      & span {
+        font-size: 1.125rem;
+      }
+
+      & img {
+        width: 1.125rem;
+        height: 1.125rem;
+      }
+    }
+  }
+}

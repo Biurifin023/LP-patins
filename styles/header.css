@@ -44,3 +44,9 @@ header{
     justify-content: center;
   }
 }
+
+@media (max-width: 23.4375rem) {
+  header {
+    padding: 1rem;
+  }
+}
